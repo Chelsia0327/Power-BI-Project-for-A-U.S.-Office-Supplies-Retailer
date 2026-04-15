@@ -1,4 +1,5 @@
 Introduction
+
 A U.S. office supplies retailer aims to enhance business performance through data-driven insights. To support this goal, we conducted an in-depth analysis of its sales data from 2014 to 2017 using Power BI. The objective was to evaluate operational efficiency, identify performance gaps, and uncover patterns in customer behaviour to inform future business strategy.
 This report is guided by the IMPACT framework to clearly explain how the data analysis was done. It includes 3 parts:
 
